@@ -1,0 +1,156 @@
+*{
+    font-family: 'Montserrat', sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-weight: 700;
+}
+.switch {
+  position: relative;
+  display: flex;
+  width: 3.2rem;
+  height: 1.7rem;
+}
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: -.1rem;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to right, hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 1.2rem;
+  width: 1.2rem;
+  left: .25rem;
+  bottom: .25rem;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+.slider.round {
+  border-radius: 34px;
+}
+.slider.round:before {
+  border-radius: 50%;
+}
+.toggle{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 80%;
+    margin: 2rem;
+    color: hsl(233, 13%, 49%);
+}
+
+body{
+    background: url("images/bg-top.svg") no-repeat top right, url("images/bg-bottom.svg") no-repeat bottom left;
+    background-color: hsl(240, 78%, 98%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.header {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem;
+    color: hsl(233, 13%, 49%);
+}
+.grid{ 
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.basic{
+    background-color: white;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    border-radius: .5rem;
+}
+.basic *{
+    margin: .4rem auto;
+}
+.professional{
+    background: linear-gradient(to right, hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    border-radius: .5rem;
+    
+}
+.professional *{
+    margin: .4rem auto;
+}
+.professional button{
+    background: white;
+    color: hsl(238, 63%, 64%);
+}
+.master{
+    background-color: white;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    border-radius: .5rem;
+    
+}
+.master *{
+    margin: .4rem auto;
+}
+.line{
+    border-top: .05rem solid hsl(232, 33%, 77%);
+    width: 80%;
+}
+button{
+    width: 80%;
+    background: linear-gradient(to right, hsl(237, 73%, 79%), hsl(238, 63%, 64%));
+    border: none;
+    padding: 1rem;
+    border-radius: .5rem;
+    color: white;
+    text-transform: uppercase;
+}
+.box .monthly{
+    display: none;
+}
+.show-monthly .box .monthly{
+    display: block;
+}
+.show-monthly .box .annually{
+    display: none;
+}
+@media only screen and (min-width: 48rem){
+    .toggle{
+        width: 40%;
+    }
+    .grid{
+        display: flex;
+        flex-direction: row;
+        width: 70%;
+        gap: 0;
+    }
+    .professional {
+        padding: 3rem 1rem;
+    }
+}
